@@ -1,0 +1,23 @@
+SCIM Privacy Policy
+
+SCIM (Star Citizen Industrial Manager) is an unofficial Windows companion published by Hazthematt.
+
+Information on your device
+
+SCIM uses the player or workspace name you enter and the records you save for blueprints, inventory, builds, mining, and cargo. It keeps those records and your settings in its local application data. If you use blueprint scanning, SCIM reads the Star Citizen logs from the folders you choose to identify blueprint unlocks and save them to your local records.
+
+Online features
+
+Catalog and source syncs contact the Star Citizen Wiki API for game reference data, such as items, blueprints, mining sources, and hauling missions. Requests may include the catalog item, mission, game version, or other reference query needed for that lookup. The service can see normal connection information such as your IP address. These requests do not send your game logs, player profile, or full SCIM database. External links open in your browser. Those websites have their own privacy practices. The Microsoft Store manages installation and updates for the Store edition under Microsoft's privacy terms.
+
+Exports, backups, and support
+
+Exports and backups are saved where you choose or in SCIM's local folders. Problem reports are local ZIP files that can include diagnostic logs, version information, and local file paths. SCIM does not automatically upload the ZIP. Review it before sharing. If you choose to post an issue or attach a file on GitHub, that content is shared through GitHub and public issues can be seen by anyone.
+
+Your choices
+
+You can skip blueprint scanning and online catalog sync, manage your records in SCIM, and delete copies of exports, backups, and diagnostic ZIPs you no longer need. SCIM keeps the records saved in your local workspace until you remove them.
+
+Privacy questions
+
+Contact the publisher through the SCIM support page at https://github.com/hazthematt/SCIM-releases/issues. Please do not post private data in a public issue.
