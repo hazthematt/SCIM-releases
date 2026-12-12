@@ -14,20 +14,20 @@ Games or Roberts Space Industries.
 Download published packages from [Releases](https://github.com/hazthematt/SCIM-releases/releases).
 Read the notes for the specific version before installing or updating.
 
-**Alpha 5 (`0.1.0-alpha.5`) is available:** [download packages and read release notes](https://github.com/hazthematt/SCIM-releases/releases/tag/v0.1.0-alpha.5).
+**Alpha 6 (`0.1.0-alpha.6`) is available:** [download packages and read release notes](https://github.com/hazthematt/SCIM-releases/releases/tag/v0.1.0-alpha.6).
 
 The installer, portable ZIP, tester notes, checksums, and build manifest are
-published. All five downloads were verified without a GitHub login, including
-matching every downloaded size and SHA-256 hash against the accepted artifacts.
-Alpha 5 is an unsigned Windows x64 prerelease. Updates remain manual; no update
-feed is enabled by this release.
+published. All five downloads were retrieved without a GitHub login and matched
+their expected sizes and SHA-256 hashes. Alpha 6 is an unsigned Windows x64
+prerelease. Updates from GitHub are manual.
 
-The Alpha 3 to Alpha 5 in-place upgrade was validated with populated synthetic
-data on Windows 11. Back up your data first and read the release notes for the
-tested scope and other-version upgrade limits.
+In Blueprints, choose **Sync Blueprint Catalog** to download crafting recipes.
+Back up your complete SCIM data folder before updating. See the tester notes for
+the Windows install and data migration checks and their limits.
 
-The [Alpha 3 release](https://github.com/hazthematt/SCIM-releases/releases/tag/v0.1.0-alpha.3)
-and [Alpha 2 release](https://github.com/hazthematt/SCIM-releases/releases/tag/v0.1.0-alpha.2)
+[Alpha 5](https://github.com/hazthematt/SCIM-releases/releases/tag/v0.1.0-alpha.5),
+[Alpha 3](https://github.com/hazthematt/SCIM-releases/releases/tag/v0.1.0-alpha.3),
+and [Alpha 2](https://github.com/hazthematt/SCIM-releases/releases/tag/v0.1.0-alpha.2)
 remain available with their original assets and notes.
 
 | Package | Getting started |
